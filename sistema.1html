@@ -1,0 +1,23 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <center>
+    <title>Inicio</title>
+    <link rel="stylesheet" href="1.1.css">
+</head>
+<body>
+    
+
+<nav>
+    <a href="SISTEMA1.1.html">Inicio</a>
+    <a href="1.1.html">Cerrar Sesión</a>
+</nav>
+
+<h1>Bienvenid@ </h1>
+
+<p>Esta es la página principal.</p>
+</center>
+</body>
+</html>
